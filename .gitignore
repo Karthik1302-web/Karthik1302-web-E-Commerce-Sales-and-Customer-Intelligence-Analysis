@@ -1,0 +1,23 @@
+# --- Large Data Files ---
+# Ignore the raw retail dataset (replace with your actual filename)
+olist_customers_dataset
+olist_order_items_dataset
+olist_order_payments_dataset
+olist_orders_dataset
+
+*.zip
+*.xlsx
+
+# --- Power BI Temporary Files ---
+# Ignore temporary backup and lock files created by Power BI
+*.tmp
+*.pbit
+*.pbix.pbit
+*.pbix.lock
+
+# --- Python/System Files ---
+# Ignore Python cache and virtual environments
+__pycache__/
+venv/
+.env
+.DS_Store
